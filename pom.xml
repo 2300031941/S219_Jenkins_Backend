@@ -95,13 +95,16 @@
 
 
   <build>
+    <finalName>ROOT</finalName>   <!-- 👈 This makes the WAR deploy as ROOT.war -->
+
     <plugins>
-      <!-- Maven Plugin for WAR packaging -->
-      <plugin>
-        <groupId>org.springframework.boot</groupId>
-        <artifactId>spring-boot-maven-plugin</artifactId>
-      </plugin>
+        <!-- Maven Plugin for WAR packaging -->
+        <plugin>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-maven-plugin</artifactId>
+        </plugin>
     </plugins>
   </build>
+
 
 </project>
